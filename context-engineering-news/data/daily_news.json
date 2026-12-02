@@ -1,96 +1,7 @@
 {
-  "generated_at": "2026-12-01T20:09:39.772961",
-  "total_items": 26,
+  "generated_at": "2026-12-02T20:09:57.563461",
+  "total_items": 19,
   "items": [
-    {
-      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "url": "https://arxiv.org/abs/2611.35150",
-      "description": "arXiv:2611.35150v1 Announce Type: new \nAbstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, ind...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "tools_frameworks",
-      "keywords": [
-        "RAG",
-        "LLM",
-        "ICL",
-        "framework",
-        "arxiv",
-        "model",
-        "tool",
-        "prompt",
-        "paper"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "url": "https://arxiv.org/abs/2611.35158",
-      "description": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfac...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "GPT",
-        "arxiv",
-        "model",
-        "reasoning",
-        "large language model",
-        "paper"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "url": "https://arxiv.org/abs/2611.35183",
-      "description": "arXiv:2611.35183v1 Announce Type: new \nAbstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables a...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "GPT",
-        "arxiv",
-        "LLM",
-        "experiment",
-        "paper"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "url": "https://arxiv.org/abs/2611.35187",
-      "description": "arXiv:2611.35187v1 Announce Type: new \nAbstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an interna...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "GPT",
-        "arxiv",
-        "LLM",
-        "study",
-        "experiment",
-        "model",
-        "large language model"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
-      "url": "https://arxiv.org/abs/2611.35233",
-      "description": "arXiv:2611.35233v1 Announce Type: new \nAbstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on ...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "arxiv",
-        "RAG",
-        "LLM",
-        "study",
-        "model",
-        "analysis",
-        "product"
-      ],
-      "score": 1.0
-    },
     {
       "title": "auto-ontology - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "url": "https://github.com/NVIDIA/auto-ontology",
@@ -100,10 +11,10 @@
       "category": "chain_of_thought",
       "keywords": [
         "context",
-        "LLM",
-        "retrieval",
         "framework",
-        "reasoning"
+        "LLM",
+        "reasoning",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -115,10 +26,10 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
-        "context",
+        "prompt",
         "context window",
-        "prompt"
+        "prompt engineering",
+        "context"
       ],
       "score": 1.0
     },
@@ -131,10 +42,10 @@
       "category": "chain_of_thought",
       "keywords": [
         "framework",
-        "chain-of-thought",
-        "audio",
         "CoT",
-        "reasoning"
+        "chain-of-thought",
+        "reasoning",
+        "audio"
       ],
       "score": 1.0
     },
@@ -146,9 +57,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "RAG",
         "reasoning",
-        "vector",
-        "RAG"
+        "vector"
       ],
       "score": 1.0
     },
@@ -160,9 +71,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "augmented",
         "RAG",
-        "retrieval"
+        "retrieval",
+        "augmented"
       ],
       "score": 1.0
     },
@@ -174,14 +85,14 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
-        "LLM",
-        "retrieval",
         "framework",
-        "vector",
         "model",
         "knowledge base",
-        "reasoning"
+        "LLM",
+        "vector",
+        "RAG",
+        "reasoning",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -193,8 +104,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "fine-tuning",
-        "RAG"
+        "RAG",
+        "fine-tuning"
       ],
       "score": 1.0
     },
@@ -206,9 +117,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "augmented",
         "RAG",
-        "retrieval"
+        "retrieval",
+        "augmented"
       ],
       "score": 1.0
     },
@@ -220,11 +131,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "API",
+        "product",
         "RAG",
         "retrieval",
-        "API",
-        "augmented",
-        "product"
+        "augmented"
       ],
       "score": 1.0
     },
@@ -236,28 +147,14 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "prompt",
+        "framework",
         "context",
         "LLM",
-        "framework",
-        "prompt",
-        "prompt engineering",
-        "paper"
+        "paper",
+        "prompt engineering"
       ],
       "score": 1.0
-    },
-    {
-      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
-      "url": "https://arxiv.org/abs/2611.35156",
-      "description": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the p...",
-      "published_date": "2026-12-01T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "RAG",
-        "arxiv",
-        "paper"
-      ],
-      "score": 0.8
     },
     {
       "title": "fastapi_mcp - Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
@@ -267,9 +164,9 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
         "context",
         "API",
+        "tool",
         "model"
       ],
       "score": 0.8
@@ -283,8 +180,8 @@
       "category": "chain_of_thought",
       "keywords": [
         "reasoning",
-        "chain-of-thought",
-        "model"
+        "model",
+        "chain-of-thought"
       ],
       "score": 0.8
     },
@@ -296,9 +193,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "library",
+        "prompt",
         "prompt engineering",
-        "prompt"
+        "library"
       ],
       "score": 0.6
     },
@@ -310,8 +207,8 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
-        "context"
+        "context",
+        "tool"
       ],
       "score": 0.6
     },
@@ -323,9 +220,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
+        "prompt",
         "paper",
-        "prompt"
+        "prompt engineering"
       ],
       "score": 0.6
     },
@@ -350,8 +247,8 @@
       "category": "chain_of_thought",
       "keywords": [
         "reasoning",
-        "step-by-step",
-        "paper"
+        "paper",
+        "step-by-step"
       ],
       "score": 0.4
     },
@@ -368,18 +265,6 @@
       "score": 0.4
     },
     {
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "description": "...",
-      "published_date": "2026-12-01T15:56:55",
-      "source": "Hugging Face Blog",
-      "category": "research_papers",
-      "keywords": [
-        "research"
-      ],
-      "score": 0.2
-    },
-    {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "description": "...",
@@ -387,8 +272,8 @@
       "source": "Hugging Face Blog",
       "category": "multimodal_context",
       "keywords": [
-        "vision",
-        "model"
+        "model",
+        "vision"
       ],
       "score": 0.2
     }
