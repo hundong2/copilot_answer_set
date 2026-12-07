@@ -1,7 +1,120 @@
 {
-  "generated_at": "2026-12-06T20:06:57.797881",
-  "total_items": 19,
+  "generated_at": "2026-12-07T20:06:52.077577",
+  "total_items": 27,
   "items": [
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "description": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "industry_news",
+      "keywords": [
+        "model",
+        "context",
+        "memory",
+        "release",
+        "reasoning",
+        "alignment",
+        "arxiv",
+        "framework",
+        "retrieval",
+        "LLM",
+        "vision"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "description": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "analysis",
+        "GPT",
+        "model",
+        "context",
+        "large language model",
+        "reasoning",
+        "arxiv"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "description": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "model",
+        "RAG",
+        "context",
+        "study",
+        "large language model",
+        "reasoning",
+        "arxiv",
+        "augmented",
+        "framework",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "description": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associa...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "GPT",
+        "RAG",
+        "memory",
+        "arxiv",
+        "experiment",
+        "framework",
+        "retrieval",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "description": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration da...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "model",
+        "RAG",
+        "large language model",
+        "arxiv",
+        "framework",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "description": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "multimodal_context",
+      "keywords": [
+        "model",
+        "large language model",
+        "arxiv",
+        "LLM",
+        "vision"
+      ],
+      "score": 1.0
+    },
     {
       "title": "auto-ontology - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "url": "https://github.com/NVIDIA/auto-ontology",
@@ -10,9 +123,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "framework",
-        "reasoning",
         "context",
+        "reasoning",
+        "framework",
         "retrieval",
         "LLM"
       ],
@@ -26,10 +139,10 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
+        "prompt",
         "context window",
         "context",
-        "prompt"
+        "prompt engineering"
       ],
       "score": 1.0
     },
@@ -41,10 +154,10 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "audio",
+        "reasoning",
         "chain-of-thought",
         "framework",
-        "reasoning",
-        "audio",
         "CoT"
       ],
       "score": 1.0
@@ -57,9 +170,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "RAG",
         "reasoning",
-        "vector"
+        "vector",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -71,9 +184,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "augmented",
         "retrieval",
-        "RAG",
-        "augmented"
+        "RAG"
       ],
       "score": 1.0
     },
@@ -85,13 +198,13 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "framework",
+        "model",
         "RAG",
         "reasoning",
         "vector",
-        "knowledge base",
+        "framework",
         "retrieval",
-        "model",
+        "knowledge base",
         "LLM"
       ],
       "score": 1.0
@@ -104,8 +217,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
-        "fine-tuning"
+        "fine-tuning",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -117,9 +230,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "augmented",
         "retrieval",
-        "RAG",
-        "augmented"
+        "RAG"
       ],
       "score": 1.0
     },
@@ -131,11 +244,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "API",
         "RAG",
         "product",
-        "retrieval",
-        "API",
-        "augmented"
+        "augmented",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -147,14 +260,48 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
-        "framework",
-        "prompt",
-        "paper",
         "context",
-        "LLM"
+        "prompt engineering",
+        "prompt",
+        "framework",
+        "LLM",
+        "paper"
       ],
       "score": 1.0
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "description": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "tools_frameworks",
+      "keywords": [
+        "tool",
+        "model",
+        "context",
+        "memory",
+        "prompt",
+        "arxiv",
+        "framework"
+      ],
+      "score": 0.8
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "description": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "tools_frameworks",
+      "keywords": [
+        "tool",
+        "model",
+        "arxiv",
+        "framework",
+        "attention"
+      ],
+      "score": 0.8
     },
     {
       "title": "fastapi_mcp - Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
@@ -165,9 +312,9 @@
       "category": "tools_frameworks",
       "keywords": [
         "tool",
-        "context",
         "API",
-        "model"
+        "model",
+        "context"
       ],
       "score": 0.8
     },
@@ -179,9 +326,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "reasoning",
         "chain-of-thought",
-        "model",
-        "reasoning"
+        "model"
       ],
       "score": 0.8
     },
@@ -193,9 +340,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
+        "prompt",
         "library",
-        "prompt"
+        "prompt engineering"
       ],
       "score": 0.6
     },
@@ -220,11 +367,28 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt engineering",
+        "prompt",
         "paper",
-        "prompt"
+        "prompt engineering"
       ],
       "score": 0.6
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "description": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an...",
+      "published_date": "2026-12-07T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "tool",
+        "company",
+        "research",
+        "product",
+        "arxiv",
+        "knowledge base"
+      ],
+      "score": 0.4
     },
     {
       "title": "optillm - Optimizing inference proxy for LLMs",
@@ -263,18 +427,6 @@
         "context"
       ],
       "score": 0.4
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "description": "...",
-      "published_date": "2026-12-04T15:30:06",
-      "source": "Hugging Face Blog",
-      "category": "industry_news",
-      "keywords": [
-        "model"
-      ],
-      "score": 0.2
     }
   ]
 }
