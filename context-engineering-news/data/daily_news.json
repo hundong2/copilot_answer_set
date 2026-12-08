@@ -1,117 +1,119 @@
 {
-  "generated_at": "2026-12-07T20:06:52.077577",
-  "total_items": 27,
+  "generated_at": "2026-12-08T20:07:20.052757",
+  "total_items": 29,
   "items": [
     {
-      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-      "url": "https://arxiv.org/abs/2612.06323",
-      "description": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully reg...",
-      "published_date": "2026-12-07T05:00:00",
-      "source": "arXiv",
-      "category": "industry_news",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "description": "...",
+      "published_date": "2026-12-08T20:06:21",
+      "source": "Hugging Face Blog",
+      "category": "rag_retrieval",
       "keywords": [
-        "model",
-        "context",
-        "memory",
-        "release",
-        "reasoning",
-        "alignment",
-        "arxiv",
-        "framework",
         "retrieval",
-        "LLM",
+        "embedding"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "description": "arXiv:2612.08167v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved substantial success on tasks with a single verifiable answer. However, some real-worl...",
+      "published_date": "2026-12-08T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "large language model",
+        "experiment",
+        "RAG",
+        "arxiv",
+        "model",
+        "reasoning",
         "vision"
       ],
       "score": 1.0
     },
     {
-      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-      "url": "https://arxiv.org/abs/2612.06327",
-      "description": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation...",
-      "published_date": "2026-12-07T05:00:00",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "description": "arXiv:2612.08248v1 Announce Type: new \nAbstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local cond...",
+      "published_date": "2026-12-08T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
-        "analysis",
-        "GPT",
+        "multimodal",
+        "RAG",
+        "research",
+        "arxiv",
         "model",
-        "context",
-        "large language model",
+        "paper",
         "reasoning",
+        "release",
+        "image",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Corpora Generation for Urdu Grammatical Error Correction",
+      "url": "https://arxiv.org/abs/2612.08272",
+      "description": "arXiv:2612.08272v1 Announce Type: new \nAbstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge of generating a robust corpus for fine-tuning deep learning models aimed at Urdu GEC. We propose a m...",
+      "published_date": "2026-12-08T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "research",
+        "model",
+        "arxiv",
+        "paper",
+        "fine-tuning"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+      "url": "https://arxiv.org/abs/2612.08318",
+      "description": "arXiv:2612.08318v1 Announce Type: new \nAbstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to outperform a single rewrite. Yet whether this search helps remains unclear, since evaluations start f...",
+      "published_date": "2026-12-08T05:00:00",
+      "source": "arXiv",
+      "category": "prompt_engineering",
+      "keywords": [
+        "instruction",
+        "GPT",
         "arxiv"
       ],
       "score": 1.0
     },
     {
-      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
-      "url": "https://arxiv.org/abs/2612.06351",
-      "description": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect...",
-      "published_date": "2026-12-07T05:00:00",
+      "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+      "url": "https://arxiv.org/abs/2612.08326",
+      "description": "arXiv:2612.08326v1 Announce Type: new \nAbstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (Pr...",
+      "published_date": "2026-12-08T05:00:00",
       "source": "arXiv",
-      "category": "rag_retrieval",
+      "category": "prompt_engineering",
       "keywords": [
+        "instruction",
         "model",
-        "RAG",
-        "context",
-        "study",
-        "large language model",
-        "reasoning",
         "arxiv",
-        "augmented",
-        "framework",
-        "LLM"
+        "prompt",
+        "fine-tuning"
       ],
       "score": 1.0
     },
     {
-      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
-      "url": "https://arxiv.org/abs/2612.06375",
-      "description": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associa...",
-      "published_date": "2026-12-07T05:00:00",
+      "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+      "url": "https://arxiv.org/abs/2612.08335",
+      "description": "arXiv:2612.08335v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet repeated application of the same specification to the same text may yield different cate...",
+      "published_date": "2026-12-08T05:00:00",
       "source": "arXiv",
-      "category": "rag_retrieval",
+      "category": "tools_frameworks",
       "keywords": [
-        "GPT",
-        "RAG",
-        "memory",
-        "arxiv",
-        "experiment",
-        "framework",
-        "retrieval",
-        "LLM"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
-      "url": "https://arxiv.org/abs/2612.06384",
-      "description": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration da...",
-      "published_date": "2026-12-07T05:00:00",
-      "source": "arXiv",
-      "category": "rag_retrieval",
-      "keywords": [
-        "model",
-        "RAG",
         "large language model",
         "arxiv",
+        "model",
+        "tool",
         "framework",
         "LLM"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "url": "https://arxiv.org/abs/2612.06385",
-      "description": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM...",
-      "published_date": "2026-12-07T05:00:00",
-      "source": "arXiv",
-      "category": "multimodal_context",
-      "keywords": [
-        "model",
-        "large language model",
-        "arxiv",
-        "LLM",
-        "vision"
       ],
       "score": 1.0
     },
@@ -123,10 +125,10 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "context",
-        "reasoning",
-        "framework",
         "retrieval",
+        "framework",
+        "reasoning",
+        "context",
         "LLM"
       ],
       "score": 1.0
@@ -139,10 +141,10 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "prompt engineering",
         "prompt",
-        "context window",
         "context",
-        "prompt engineering"
+        "context window"
       ],
       "score": 1.0
     },
@@ -154,11 +156,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "CoT",
         "audio",
-        "reasoning",
-        "chain-of-thought",
         "framework",
-        "CoT"
+        "reasoning",
+        "chain-of-thought"
       ],
       "score": 1.0
     },
@@ -170,9 +172,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "reasoning",
+        "RAG",
         "vector",
-        "RAG"
+        "reasoning"
       ],
       "score": 1.0
     },
@@ -184,9 +186,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "augmented",
+        "RAG",
         "retrieval",
-        "RAG"
+        "augmented"
       ],
       "score": 1.0
     },
@@ -198,13 +200,13 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "model",
         "RAG",
-        "reasoning",
-        "vector",
-        "framework",
         "retrieval",
+        "model",
+        "reasoning",
+        "framework",
         "knowledge base",
+        "vector",
         "LLM"
       ],
       "score": 1.0
@@ -230,9 +232,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "augmented",
+        "RAG",
         "retrieval",
-        "RAG"
+        "augmented"
       ],
       "score": 1.0
     },
@@ -244,11 +246,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "API",
         "RAG",
-        "product",
+        "retrieval",
         "augmented",
-        "retrieval"
+        "product",
+        "API"
       ],
       "score": 1.0
     },
@@ -260,46 +262,63 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "context",
         "prompt engineering",
-        "prompt",
+        "paper",
         "framework",
-        "LLM",
-        "paper"
+        "prompt",
+        "context",
+        "LLM"
       ],
       "score": 1.0
     },
     {
-      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-      "url": "https://arxiv.org/abs/2612.06334",
-      "description": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows...",
-      "published_date": "2026-12-07T05:00:00",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "description": "arXiv:2612.07999v1 Announce Type: new \nAbstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judge...",
+      "published_date": "2026-12-08T05:00:00",
       "source": "arXiv",
-      "category": "tools_frameworks",
+      "category": "multimodal_context",
       "keywords": [
-        "tool",
-        "model",
-        "context",
-        "memory",
-        "prompt",
+        "experiment",
+        "alignment",
         "arxiv",
-        "framework"
+        "model",
+        "vision",
+        "prompt",
+        "image",
+        "compression"
       ],
       "score": 0.8
     },
     {
-      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
-      "url": "https://arxiv.org/abs/2612.06379",
-      "description": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does...",
-      "published_date": "2026-12-07T05:00:00",
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "url": "https://arxiv.org/abs/2612.08000",
+      "description": "arXiv:2612.08000v1 Announce Type: new \nAbstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in case of non-dictionary words, jargons or some proper nouns. Meaning of terms evolve over years whic...",
+      "published_date": "2026-12-08T05:00:00",
       "source": "arXiv",
-      "category": "tools_frameworks",
+      "category": "research_papers",
       "keywords": [
-        "tool",
-        "model",
+        "experiment",
+        "context",
+        "arxiv"
+      ],
+      "score": 0.8
+    },
+    {
+      "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+      "url": "https://arxiv.org/abs/2612.08325",
+      "description": "arXiv:2612.08325v1 Announce Type: new \nAbstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by prompting a small model, which decid...",
+      "published_date": "2026-12-08T05:00:00",
+      "source": "arXiv",
+      "category": "prompt_engineering",
+      "keywords": [
         "arxiv",
-        "framework",
-        "attention"
+        "model",
+        "reasoning",
+        "prompting",
+        "prompt",
+        "example",
+        "LLM"
       ],
       "score": 0.8
     },
@@ -311,10 +330,10 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
-        "API",
         "model",
-        "context"
+        "context",
+        "tool",
+        "API"
       ],
       "score": 0.8
     },
@@ -326,11 +345,28 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "reasoning",
         "chain-of-thought",
-        "model"
+        "model",
+        "reasoning"
       ],
       "score": 0.8
+    },
+    {
+      "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.08358",
+      "description": "arXiv:2612.08358v1 Announce Type: new \nAbstract: How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from i...",
+      "published_date": "2026-12-08T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "experiment",
+        "arxiv",
+        "model",
+        "paper",
+        "image",
+        "vision"
+      ],
+      "score": 0.6
     },
     {
       "title": "yao-open-prompts - Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.",
@@ -340,9 +376,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt",
         "library",
-        "prompt engineering"
+        "prompt engineering",
+        "prompt"
       ],
       "score": 0.6
     },
@@ -354,8 +390,8 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
-        "context"
+        "context",
+        "tool"
       ],
       "score": 0.6
     },
@@ -367,28 +403,11 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "prompt engineering",
         "prompt",
-        "paper",
-        "prompt engineering"
+        "paper"
       ],
       "score": 0.6
-    },
-    {
-      "title": "OwnPI: Your Own Principal Investigator",
-      "url": "https://arxiv.org/abs/2612.06341",
-      "description": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an...",
-      "published_date": "2026-12-07T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "tool",
-        "company",
-        "research",
-        "product",
-        "arxiv",
-        "knowledge base"
-      ],
-      "score": 0.4
     },
     {
       "title": "optillm - Optimizing inference proxy for LLMs",
@@ -410,9 +429,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "reasoning",
         "step-by-step",
-        "paper"
+        "paper",
+        "reasoning"
       ],
       "score": 0.4
     },
