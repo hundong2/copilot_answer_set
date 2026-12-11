@@ -7,228 +7,308 @@
     <language>en-us</language>
     <copyright>Copyright 2026 Context Engineering Daily</copyright>
     <generator>Context Engineering News Generator</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 20:07:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:07:55 +0000</lastBuildDate>
     <atom:link href="https://your-username.github.io/context-engineering-news/rss.xml" rel="self" type="application/rss+xml"/>
     <category>Technology</category>
     <category>Artificial Intelligence</category>
     <category>Machine Learning</category>
     <item>
-      <title>FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval</title>
-      <link>https://arxiv.org/abs/2612.13750</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13750</guid>
-      <description>arXiv:2612.13750v1 Announce Type: new 
-Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaM...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, arxiv, LLM, instruction, summarization | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Prompt Engineering</category>
-      <category>retrieval</category>
-      <category>arxiv</category>
-      <category>LLM</category>
-    </item>
-    <item>
-      <title>Large language models&amp;#x27; biased associations towards people with HIV</title>
-      <link>https://arxiv.org/abs/2612.13754</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13754</guid>
-      <description>arXiv:2612.13754v1 Announce Type: new 
-Abstract: As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated their responses to t...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, LLM, model, GPT, large language model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>arxiv</category>
-      <category>LLM</category>
-      <category>model</category>
-    </item>
-    <item>
-      <title>Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs</title>
-      <link>https://arxiv.org/abs/2612.13755</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13755</guid>
-      <description>arXiv:2612.13755v1 Announce Type: new 
-Abstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language specifications or ...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, LLM, context, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>experiment</category>
-      <category>arxiv</category>
-      <category>LLM</category>
-    </item>
-    <item>
-      <title>SeaMem: Structured Evidence Access for Long-Term Agent Memory</title>
-      <link>https://arxiv.org/abs/2612.13756</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13756</guid>
-      <description>arXiv:2612.13756v1 Announce Type: new 
-Abstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in its native con...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; RAG, arxiv, LLM, context window, context | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Context Management</category>
-      <category>RAG</category>
-      <category>arxiv</category>
-      <category>LLM</category>
-    </item>
-    <item>
-      <title>Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</title>
-      <link>https://arxiv.org/abs/2612.13892</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13892</guid>
-      <description>arXiv:2612.13892v1 Announce Type: new 
-Abstract: We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual by...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, vision, model, transformer, attention | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Context Management</category>
-      <category>arxiv</category>
-      <category>vision</category>
-      <category>model</category>
-    </item>
-    <item>
-      <title>High-Fertility Languages Reason in Compressed, Load-Bearing Chains</title>
-      <link>https://arxiv.org/abs/2612.13913</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13913</guid>
-      <description>arXiv:2612.13913v1 Announce Type: new 
-Abstract: Tokenizer fertility, or the average number of tokens needed to encode a fixed amount of content for a tokenizer, can be an order of magnitude higher in some languages than it is for English, so reasoning traces in high-fertility languages (e.g. Telugu...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; RAG, arxiv, compression, model, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Chain Of Thought</category>
-      <category>RAG</category>
-      <category>arxiv</category>
-      <category>compression</category>
-    </item>
-    <item>
-      <title>Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance</title>
-      <link>https://arxiv.org/abs/2612.14018</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.14018</guid>
-      <description>arXiv:2612.14018v1 Announce Type: new 
-Abstract: Restricted cash and voucher assistance delivered through retailers requires every item of each retailer&amp;#x27;s assortment to be mapped onto the programme&amp;#x27;s goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual an...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, model, zero-shot, embedding, product | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija</title>
+      <link>https://arxiv.org/abs/2612.15506</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15506</guid>
+      <description>arXiv:2612.15506v1 Announce Type: new 
+Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messag...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, instruction, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
       <category>Industry News</category>
-      <category>arxiv</category>
+      <category>LLM</category>
       <category>model</category>
-      <category>zero-shot</category>
+      <category>large language model</category>
     </item>
     <item>
-      <title>Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations</title>
-      <link>https://arxiv.org/abs/2612.13798</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13798</guid>
-      <description>arXiv:2612.13798v1 Announce Type: new 
-Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher&amp;#x27;s understanding of a research article, and study one part by computatio...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, ICL, model, paper | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication</title>
+      <link>https://arxiv.org/abs/2612.15508</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15508</guid>
+      <description>arXiv:2612.15508v1 Announce Type: new 
+Abstract: Every production tool-calling stack validates tool names against a registry, so &amp;quot;check
+  the list&amp;quot; sounds like a solved problem. We show it is not, on a deployed drug-discovery
+  agent over an authoritative 41-tool registry. Putting the complete regis...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, context window, retrieval, tool | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>experiment</category>
-      <category>arxiv</category>
-      <category>ICL</category>
+      <category>Industry News</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>context window</category>
     </item>
     <item>
-      <title>Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation</title>
-      <link>https://arxiv.org/abs/2612.13965</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13965</guid>
-      <description>arXiv:2612.13965v1 Announce Type: new 
-Abstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval latency and throughput become critical bottlenecks. Prior work has shown that partitioning datastores a...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, vector, augmented, RAG, arxiv | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus</title>
+      <link>https://arxiv.org/abs/2612.15511</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15511</guid>
+      <description>arXiv:2612.15511v1 Announce Type: new 
+Abstract: Temporal questions fail when retrieval loses one entity, metric, or period even though the corpus contains every required fact. Pooled queries favor dominant passages, while early conflict resolution can collapse revisions, guidance, or historical val...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, vision, context, arxiv, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
       <category>Rag Retrieval</category>
       <category>retrieval</category>
-      <category>vector</category>
-      <category>augmented</category>
-    </item>
-    <item>
-      <title>Choosing the Second Check: Provenance-Guided Verification for AI Agents</title>
-      <link>https://arxiv.org/abs/2612.13974</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13974</guid>
-      <description>arXiv:2612.13974v1 Announce Type: new 
-Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panel...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, context, paper, framework | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>experiment</category>
-      <category>arxiv</category>
+      <category>vision</category>
       <category>context</category>
     </item>
     <item>
-      <title>SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting</title>
-      <link>https://arxiv.org/abs/2612.13760</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13760</guid>
-      <description>arXiv:2612.13760v1 Announce Type: new 
-Abstract: Probabilistic time series forecasting (PTSF) is critical for risk-sensitive applications, as it aims to provide accurate predictions with reliable uncertainty estimates. However, real-world PTSF often faces distribution shift, where future temporal dy...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, RAG, arxiv, alignment, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>experiment</category>
-      <category>RAG</category>
-      <category>arxiv</category>
-    </item>
-    <item>
-      <title>Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models</title>
-      <link>https://arxiv.org/abs/2612.13762</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13762</guid>
-      <description>arXiv:2612.13762v1 Announce Type: new 
-Abstract: Pfirrmann grades summarize lumbar disc degeneration in five categories. We evaluated the interpretability of a continuous score derived from sagittal T2-weighted magnetic resonance imaging and its stability under image perturbation and across data sou...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; RAG, arxiv, model, study, analysis | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>RAG</category>
-      <category>arxiv</category>
-      <category>model</category>
-    </item>
-    <item>
-      <title>Async Attention</title>
-      <link>https://arxiv.org/abs/2612.13771</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13771</guid>
-      <description>arXiv:2612.13771v1 Announce Type: new 
-Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later s...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, vector, RAG, arxiv, LLM | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication</title>
+      <link>https://arxiv.org/abs/2612.15514</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15514</guid>
+      <description>arXiv:2612.15514v1 Announce Type: new 
+Abstract: During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation t...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, retrieval, augmented | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
       <category>Rag Retrieval</category>
-      <category>retrieval</category>
-      <category>vector</category>
-      <category>RAG</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
     </item>
     <item>
-      <title>PKET: A Transformer with Photonic Kernel Self-Attention for Rotating Machinery Fault Diagnosis</title>
-      <link>https://arxiv.org/abs/2612.13788</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13788</guid>
-      <description>arXiv:2612.13788v1 Announce Type: new 
-Abstract: Rotating-machinery fault diagnosis is challenged by interference and noise that mask weak fault signatures, speed-dependent changes that increase intra-class variability, and differing operating conditions between training and test data that can induc...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, vector, RAG, arxiv, transformer | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks</title>
+      <link>https://arxiv.org/abs/2612.15517</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15517</guid>
+      <description>arXiv:2612.15517v1 Announce Type: new 
+Abstract: Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validation, and a private set that leaks...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, prompt, arxiv | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Industry News</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
+    </item>
+    <item>
+      <title>Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026</title>
+      <link>https://arxiv.org/abs/2612.15518</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15518</guid>
+      <description>arXiv:2612.15518v1 Announce Type: new 
+Abstract: With the FIFA World Cup 2026 now concluded, global focus has shifted from pre-tournament excitement to evaluating the predictive tools that attempted to forecast the tournament. This work investigates whether different LLMs produce distinct prediction...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, tool, analysis | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
       <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
+    </item>
+    <item>
+      <title>SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.15525</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15525</guid>
+      <description>arXiv:2612.15525v1 Announce Type: new 
+Abstract: Tool-based memory systems enable agents to autonomously manage long-term memories, but may introduce substantial token overhead through unnecessary retrieval and excessive memory returns. We propose SwiftMem, a lightweight and token-efficient memory s...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, retrieval, tool, experiment, memory | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>retrieval</category>
+      <category>tool</category>
+    </item>
+    <item>
+      <title>Faithfulness Under Pressure: Evaluating Hallucination Detectors for Financial RAG</title>
+      <link>https://arxiv.org/abs/2612.15528</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15528</guid>
+      <description>arXiv:2612.15528v1 Announce Type: new 
+Abstract: Retrieval-augmented generation (RAG) is increasingly used in financial applications where generated answers must be grounded in specific documents, filings, or disclosures. Yet even with relevant context, answers may contradict, overextend, or misinte...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, demonstration, retrieval, vision, context | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Rag Retrieval</category>
+      <category>LLM</category>
+      <category>demonstration</category>
+      <category>retrieval</category>
+    </item>
+    <item>
+      <title>The Occupancy Curve: Why Note-Placement Accuracy Depends on How Full the Folder Already Is</title>
+      <link>https://arxiv.org/abs/2612.15573</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15573</guid>
+      <description>arXiv:2612.15573v1 Announce Type: new 
+Abstract: When an agent writes a note, something has to decide which folder it goes in. Recent work scores that decision with a single accuracy number. We show that number is an average over two very different situations: filing into a folder that already holds...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, retrieval, analysis, prompt, prompting | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Rag Retrieval</category>
+      <category>model</category>
+      <category>retrieval</category>
+      <category>analysis</category>
+    </item>
+    <item>
+      <title>The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?</title>
+      <link>https://arxiv.org/abs/2612.15575</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15575</guid>
+      <description>arXiv:2612.15575v1 Announce Type: new 
+Abstract: Authorship verification (AV) plays a central role in trust and safety applications, where high-stakes decisions and large volumes of text demand both accuracy and efficiency. Yet AV research has focused primarily on predictive quality, leaving unanswe...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, research, memory | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
+    </item>
+    <item>
+      <title>Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening</title>
+      <link>https://arxiv.org/abs/2612.15599</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15599</guid>
+      <description>arXiv:2612.15599v1 Announce Type: new 
+Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemin...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, analysis, experiment, research, paper | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>model</category>
+      <category>analysis</category>
       <category>experiment</category>
-      <category>vector</category>
-      <category>RAG</category>
+    </item>
+    <item>
+      <title>Harness/Model Co-Design at the Architectural Level via Programmable Latent Context</title>
+      <link>https://arxiv.org/abs/2612.15697</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15697</guid>
+      <description>arXiv:2612.15697v1 Announce Type: new 
+Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncat...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, context window, summarization, retrieval, context | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Context Management</category>
+      <category>model</category>
+      <category>context window</category>
+      <category>summarization</category>
+    </item>
+    <item>
+      <title>VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation</title>
+      <link>https://arxiv.org/abs/2612.15841</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15841</guid>
+      <description>arXiv:2612.15841v1 Announce Type: new 
+Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Exis...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, alignment, large language model, vision | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>alignment</category>
+    </item>
+    <item>
+      <title>Personal Agent Market with Verification</title>
+      <link>https://arxiv.org/abs/2612.15861</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15861</guid>
+      <description>arXiv:2612.15861v1 Announce Type: new 
+Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual match...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, analysis, context, research, arxiv | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>model</category>
+      <category>analysis</category>
+      <category>context</category>
+    </item>
+    <item>
+      <title>Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty</title>
+      <link>https://arxiv.org/abs/2612.15896</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15896</guid>
+      <description>arXiv:2612.15896v1 Announce Type: new 
+Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correc...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, large language model, analysis, framework, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>model</category>
+      <category>large language model</category>
+      <category>analysis</category>
+    </item>
+    <item>
+      <title>Agentic Skill Attribution via Causal Graph Discovery</title>
+      <link>https://arxiv.org/abs/2612.15898</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15898</guid>
+      <description>arXiv:2612.15898v1 Announce Type: new 
+Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent&amp;#x27;s input contex...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, context, framework | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
+    </item>
+    <item>
+      <title>Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages</title>
+      <link>https://arxiv.org/abs/2612.15628</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15628</guid>
+      <description>arXiv:2612.15628v1 Announce Type: new 
+Abstract: Reading a model&amp;#x27;s chain-of-thought (CoT) is a promising way to oversee a model&amp;#x27;s behavior, but the evidence for it comes almost entirely from English. We asked whether CoT oversight still works when a user writes in a low-resource language like in Swa...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, analysis, chain-of-thought, reasoning, prompt | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Chain Of Thought</category>
+      <category>model</category>
+      <category>analysis</category>
+      <category>chain-of-thought</category>
+    </item>
+    <item>
+      <title>When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers</title>
+      <link>https://arxiv.org/abs/2612.15632</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15632</guid>
+      <description>arXiv:2612.15632v1 Announce Type: new 
+Abstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\le 2$-hop) supervision the...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, alignment, vision, context, chain-of-thought | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Chain Of Thought</category>
+      <category>model</category>
+      <category>alignment</category>
+      <category>vision</category>
+    </item>
+    <item>
+      <title>Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training</title>
+      <link>https://arxiv.org/abs/2612.15723</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15723</guid>
+      <description>arXiv:2612.15723v1 Announce Type: new 
+Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, arxiv, vector | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>arxiv</category>
+    </item>
+    <item>
+      <title>ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost</title>
+      <link>https://arxiv.org/abs/2612.15802</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15802</guid>
+      <description>arXiv:2612.15802v1 Announce Type: new 
+Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experiment...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, large language model, framework, experiment | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>LLM</category>
+      <category>model</category>
+      <category>large language model</category>
     </item>
     <item>
       <title>auto-ontology - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.</title>
       <link>https://github.com/NVIDIA/auto-ontology</link>
       <guid isPermaLink="false">https://github.com/NVIDIA/auto-ontology</guid>
-      <description>Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, LLM, context, framework, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, retrieval, context, framework, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Mon, 27 Apr 2026 21:45:56 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Chain Of Thought</category>
-      <category>retrieval</category>
       <category>LLM</category>
+      <category>retrieval</category>
       <category>context</category>
     </item>
     <item>
       <title>Context-Engineering - &amp;quot;Context engineering is the delicate art and science of filling the context window with just the right information for the next step.&amp;quot; — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of context design, orchestration, and optimization.</title>
       <link>https://github.com/jasontang-ai/Context-Engineering</link>
       <guid isPermaLink="false">https://github.com/jasontang-ai/Context-Engineering</guid>
-      <description>&amp;quot;Context engineering is the delicate art and science of filling the context window with just the right information for the next step.&amp;quot; — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of context design, orchestration, and optimization.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt, prompt engineering, context window, context | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>&amp;quot;Context engineering is the delicate art and science of filling the context window with just the right information for the next step.&amp;quot; — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of context design, orchestration, and optimization.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt, context, context window, prompt engineering | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Sun, 29 Jun 2025 00:16:36 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Prompt Engineering</category>
       <category>prompt</category>
-      <category>prompt engineering</category>
+      <category>context</category>
       <category>context window</category>
     </item>
     <item>
       <title>ThinkSound - [NeurIPS 2025] PyTorch implementation of [ThinkSound], a unified framework for generating audio from any modality, guided by Chain-of-Thought (CoT) reasoning.</title>
       <link>https://github.com/QwenAudio/ThinkSound</link>
       <guid isPermaLink="false">https://github.com/QwenAudio/ThinkSound</guid>
-      <description>[NeurIPS 2025] PyTorch implementation of [ThinkSound], a unified framework for generating audio from any modality, guided by Chain-of-Thought (CoT) reasoning.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; audio, chain-of-thought, CoT, framework, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>[NeurIPS 2025] PyTorch implementation of [ThinkSound], a unified framework for generating audio from any modality, guided by Chain-of-Thought (CoT) reasoning.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; framework, chain-of-thought, reasoning, CoT, audio | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Fri, 27 Jun 2025 02:27:00 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Chain Of Thought</category>
-      <category>audio</category>
+      <category>framework</category>
       <category>chain-of-thought</category>
-      <category>CoT</category>
+      <category>reasoning</category>
     </item>
     <item>
       <title>PageIndex - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG</title>
@@ -258,13 +338,13 @@ Abstract: Rotating-machinery fault diagnosis is challenged by interference and n
       <title>KAG - KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&amp;amp;A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.</title>
       <link>https://github.com/OpenSPG/KAG</link>
       <guid isPermaLink="false">https://github.com/OpenSPG/KAG</guid>
-      <description>KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&amp;amp;A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, vector, RAG, LLM, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&amp;amp;A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, retrieval, vector, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Sat, 21 Sep 2024 13:56:44 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Rag Retrieval</category>
+      <category>LLM</category>
+      <category>model</category>
       <category>retrieval</category>
-      <category>vector</category>
-      <category>RAG</category>
     </item>
     <item>
       <title>Kiln - Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.</title>
@@ -293,74 +373,87 @@ Abstract: Rotating-machinery fault diagnosis is challenged by interference and n
       <title>R2R - SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.</title>
       <link>https://github.com/SciPhi-AI/R2R</link>
       <guid isPermaLink="false">https://github.com/SciPhi-AI/R2R</guid>
-      <description>SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, augmented, RAG, API, product | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; retrieval, augmented, API, product, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Mon, 12 Feb 2024 03:24:27 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Rag Retrieval</category>
       <category>retrieval</category>
       <category>augmented</category>
-      <category>RAG</category>
+      <category>API</category>
     </item>
     <item>
       <title>awesome-prompts - Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.</title>
       <link>https://github.com/ai-boost/awesome-prompts</link>
       <guid isPermaLink="false">https://github.com/ai-boost/awesome-prompts</guid>
-      <description>Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt engineering, LLM, context, paper, framework | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
+      <description>Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, prompt engineering, context, framework, prompt | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 100%&amp;lt;/small&amp;gt;</description>
       <pubDate>Fri, 19 Jan 2024 15:15:10 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Prompt Engineering</category>
-      <category>prompt engineering</category>
       <category>LLM</category>
+      <category>prompt engineering</category>
       <category>context</category>
     </item>
     <item>
-      <title>Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.13889</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13889</guid>
-      <description>arXiv:2612.13889v1 Announce Type: new 
-Abstract: We investigate the proposal that mathematical concepts are largely learned through experience in the symbolic environment. This proposal has previously been investigated using relatively small corpora. Here we use the Pile, an NLP corpus of 800GB. We ...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, model, study, memory, large language model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification</title>
+      <link>https://arxiv.org/abs/2612.15625</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15625</guid>
+      <description>arXiv:2612.15625v1 Announce Type: new 
+Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEB...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; LLM, model, tool, analysis, prompt | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>arxiv</category>
-      <category>model</category>
-      <category>study</category>
-    </item>
-    <item>
-      <title>A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation</title>
-      <link>https://arxiv.org/abs/2612.13797</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13797</guid>
-      <description>arXiv:2612.13797v1 Announce Type: new 
-Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Mois...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; audio, study, arxiv, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>audio</category>
-      <category>study</category>
-      <category>arxiv</category>
-    </item>
-    <item>
-      <title>ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum</title>
-      <link>https://arxiv.org/abs/2612.13901</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13901</guid>
-      <description>arXiv:2612.13901v1 Announce Type: new 
-Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response qual...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, LLM, compression, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>experiment</category>
-      <category>arxiv</category>
+      <category>Tools Frameworks</category>
       <category>LLM</category>
+      <category>model</category>
+      <category>tool</category>
+    </item>
+    <item>
+      <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
+      <link>https://arxiv.org/abs/2612.15631</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15631</guid>
+      <description>arXiv:2612.15631v1 Announce Type: new 
+Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; image, model, vision, arxiv, multimodal | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Multimodal Context</category>
+      <category>image</category>
+      <category>model</category>
+      <category>vision</category>
+    </item>
+    <item>
+      <title>AI Goes Mainstream: The Scaling Era and the Rise of Generative AI</title>
+      <link>https://arxiv.org/abs/2612.15820</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15820</guid>
+      <description>arXiv:2612.15820v1 Announce Type: new 
+Abstract: In November 2026, the &amp;quot;One Hundred Year Study on Artificial Intelligence&amp;quot; project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidiscipli...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, study, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>arxiv</category>
+      <category>study</category>
+      <category>RAG</category>
+    </item>
+    <item>
+      <title>Unsupervised Compositional Generalization with Linear Additive Energy Models</title>
+      <link>https://arxiv.org/abs/2612.15750</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15750</guid>
+      <description>arXiv:2612.15750v1 Announce Type: new 
+Abstract: Can a model learn to recombine k latent binary attributes when neither their labels nor all $2^k$ of their combinations are observed? Motivated by recent work using additive energy distributions (AEDs) to represent and compose visual concepts, we prov...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, vector, study, arxiv, product | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Research Papers</category>
+      <category>model</category>
+      <category>vector</category>
+      <category>study</category>
     </item>
     <item>
       <title>fastapi_mcp - Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!</title>
       <link>https://github.com/tadata-org/fastapi_mcp</link>
       <guid isPermaLink="false">https://github.com/tadata-org/fastapi_mcp</guid>
-      <description>Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; API, context, model, tool | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <description>Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; tool, context, model, API | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
       <pubDate>Sat, 08 Mar 2025 11:15:43 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Tools Frameworks</category>
-      <category>API</category>
+      <category>tool</category>
       <category>context</category>
       <category>model</category>
     </item>
@@ -368,21 +461,34 @@ Abstract: Nowadays, LLMs are transforming smart mobile applications but demand h
       <title>cosmos-reason1 - Cosmos-Reason1 models understand the physical common sense and generate appropriate embodied decisions in natural language through long chain-of-thought reasoning processes.</title>
       <link>https://github.com/nvidia-cosmos/cosmos-reason1</link>
       <guid isPermaLink="false">https://github.com/nvidia-cosmos/cosmos-reason1</guid>
-      <description>Cosmos-Reason1 models understand the physical common sense and generate appropriate embodied decisions in natural language through long chain-of-thought reasoning processes.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; chain-of-thought, reasoning, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
+      <description>Cosmos-Reason1 models understand the physical common sense and generate appropriate embodied decisions in natural language through long chain-of-thought reasoning processes.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, chain-of-thought, reasoning | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 80%&amp;lt;/small&amp;gt;</description>
       <pubDate>Sun, 02 Mar 2025 15:23:55 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Chain Of Thought</category>
+      <category>model</category>
       <category>chain-of-thought</category>
       <category>reasoning</category>
-      <category>model</category>
     </item>
     <item>
-      <title>Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?</title>
-      <link>https://arxiv.org/abs/2612.14010</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.14010</guid>
-      <description>arXiv:2612.14010v1 Announce Type: new 
-Abstract: Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive Harness Improvement (RHI), wh...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, model, analysis, framework | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>SafeDecontam: Risk-Controlled Benchmark Decontamination</title>
+      <link>https://arxiv.org/abs/2612.15610</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15610</guid>
+      <description>arXiv:2612.15610v1 Announce Type: new 
+Abstract: Benchmark corpus filtering requires an explicit operating point: permissive rules leave leakage in place, whereas aggressive rules delete legitimate related material. SafeDecontam is a source-level deletion rule applied after an upstream retriever ret...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; model, arxiv, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
+      <author>noreply@contextengineering.news (arXiv)</author>
+      <category>Rag Retrieval</category>
+      <category>model</category>
+      <category>arxiv</category>
+      <category>RAG</category>
+    </item>
+    <item>
+      <title>Learning Curves: Mathematics, Psychology, Cybernetics, Machine Learning</title>
+      <link>https://arxiv.org/abs/2612.15778</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15778</guid>
+      <description>arXiv:2612.15778v1 Announce Type: new 
+Abstract: The monograph is devoted to mathematical models of iterative learning - the repeated performance, by a learning system (natural or artificial), of the same actions under constant external conditions and an unchanging goal. It systematizes more than th...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, model, research | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
       <category>Research Papers</category>
       <category>experiment</category>
@@ -390,104 +496,51 @@ Abstract: Recent advances in automatic harness optimization have enabled agents 
       <category>model</category>
     </item>
     <item>
-      <title>git-signoff: Bringing Human Accountability Back to Agent-Powered Research</title>
-      <link>https://arxiv.org/abs/2612.13894</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13894</guid>
-      <description>arXiv:2612.13894v1 Announce Type: new 
-Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human ove...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, model, research, analysis, product | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
+      <title>SER-RS: Selection-Evidence Recycling for Randomized Smoothing</title>
+      <link>https://arxiv.org/abs/2612.15797</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.15797</guid>
+      <description>arXiv:2612.15797v1 Announce Type: new 
+Abstract: Randomized smoothing (RS) certifies that a classifier&amp;#x27;s prediction is unchanged within an $\ell_2$ radius, but requires many forward passes under Gaussian noise. Standard RS uses one set of noisy predictions to select a class and a fresh set to certif...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <pubDate>Fri, 11 Dec 2026 05:00:00 </pubDate>
       <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
+      <category>Rag Retrieval</category>
       <category>arxiv</category>
-      <category>model</category>
-      <category>research</category>
-    </item>
-    <item>
-      <title>Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery</title>
-      <link>https://arxiv.org/abs/2612.13759</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13759</guid>
-      <description>arXiv:2612.13759v1 Announce Type: new 
-Abstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge c...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; experiment, arxiv, platform, model, API | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Industry News</category>
-      <category>experiment</category>
-      <category>arxiv</category>
-      <category>platform</category>
-    </item>
-    <item>
-      <title>Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels</title>
-      <link>https://arxiv.org/abs/2612.13761</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13761</guid>
-      <description>arXiv:2612.13761v1 Announce Type: new 
-Abstract: Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data. We introdu...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, example, RAG | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>In Context Learning</category>
-      <category>arxiv</category>
-      <category>example</category>
       <category>RAG</category>
     </item>
     <item>
       <title>yao-open-prompts - Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.</title>
       <link>https://github.com/yaojingang/yao-open-prompts</link>
       <guid isPermaLink="false">https://github.com/yaojingang/yao-open-prompts</guid>
-      <description>Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt, prompt engineering, library | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <description>Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt, library, prompt engineering | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
       <pubDate>Wed, 06 May 2026 13:04:20 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Prompt Engineering</category>
       <category>prompt</category>
-      <category>prompt engineering</category>
       <category>library</category>
+      <category>prompt engineering</category>
     </item>
     <item>
       <title>code-review-graph - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.</title>
       <link>https://github.com/tirth8205/code-review-graph</link>
       <guid isPermaLink="false">https://github.com/tirth8205/code-review-graph</guid>
-      <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; context, tool | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <description>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; tool, context | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
       <pubDate>Thu, 26 Feb 2026 17:25:13 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Tools Frameworks</category>
-      <category>context</category>
       <category>tool</category>
+      <category>context</category>
     </item>
     <item>
       <title>AlphaCodium - Official implementation for the paper: &amp;quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&amp;quot;&amp;quot;</title>
       <link>https://github.com/Codium-ai/AlphaCodium</link>
       <guid isPermaLink="false">https://github.com/Codium-ai/AlphaCodium</guid>
-      <description>Official implementation for the paper: &amp;quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&amp;quot;&amp;quot;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; paper, prompt, prompt engineering | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
+      <description>Official implementation for the paper: &amp;quot;Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering&amp;quot;&amp;quot;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; prompt, prompt engineering, paper | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 60%&amp;lt;/small&amp;gt;</description>
       <pubDate>Sun, 14 Jan 2024 15:17:18 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Prompt Engineering</category>
-      <category>paper</category>
       <category>prompt</category>
       <category>prompt engineering</category>
-    </item>
-    <item>
-      <title>DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming</title>
-      <link>https://arxiv.org/abs/2612.13959</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13959</guid>
-      <description>arXiv:2612.13959v1 Announce Type: new 
-Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, experiment, framework | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 40%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>arxiv</category>
-      <category>experiment</category>
-      <category>framework</category>
-    </item>
-    <item>
-      <title>Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data</title>
-      <link>https://arxiv.org/abs/2612.13757</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.13757</guid>
-      <description>arXiv:2612.13757v1 Announce Type: new 
-Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women&amp;#x27;s health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine...&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; arXiv | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; arxiv, study, model | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 40%&amp;lt;/small&amp;gt;</description>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 </pubDate>
-      <author>noreply@contextengineering.news (arXiv)</author>
-      <category>Research Papers</category>
-      <category>arxiv</category>
-      <category>study</category>
-      <category>model</category>
+      <category>paper</category>
     </item>
     <item>
       <title>optillm - Optimizing inference proxy for LLMs</title>
@@ -503,13 +556,13 @@ Abstract: Intimate partner violence (IPV) is one of the most pervasive forms of 
       <title>Video-of-Thought - Video Chain of Thought, Codes for ICML 2024 paper: &amp;quot;Video-of-Thought: Step-by-Step Video Reasoning from Perception to Cognition&amp;quot;</title>
       <link>https://github.com/scofield7419/Video-of-Thought</link>
       <guid isPermaLink="false">https://github.com/scofield7419/Video-of-Thought</guid>
-      <description>Video Chain of Thought, Codes for ICML 2024 paper: &amp;quot;Video-of-Thought: Step-by-Step Video Reasoning from Perception to Cognition&amp;quot;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; paper, reasoning, step-by-step | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 40%&amp;lt;/small&amp;gt;</description>
+      <description>Video Chain of Thought, Codes for ICML 2024 paper: &amp;quot;Video-of-Thought: Step-by-Step Video Reasoning from Perception to Cognition&amp;quot;&amp;lt;br&amp;gt;&amp;lt;br&amp;gt;&amp;lt;small&amp;gt;&amp;lt;strong&amp;gt;Source:&amp;lt;/strong&amp;gt; GitHub | &amp;lt;strong&amp;gt;Keywords:&amp;lt;/strong&amp;gt; step-by-step, reasoning, paper | &amp;lt;strong&amp;gt;Relevance:&amp;lt;/strong&amp;gt; 40%&amp;lt;/small&amp;gt;</description>
       <pubDate>Mon, 06 May 2024 03:40:03 +0000</pubDate>
       <author>noreply@contextengineering.news (GitHub)</author>
       <category>Chain Of Thought</category>
-      <category>paper</category>
-      <category>reasoning</category>
       <category>step-by-step</category>
+      <category>reasoning</category>
+      <category>paper</category>
     </item>
     <item>
       <title>WrenAI - GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.</title>
