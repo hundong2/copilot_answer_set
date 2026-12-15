@@ -1,118 +1,118 @@
 {
-  "generated_at": "2026-12-14T20:08:11.437954",
-  "total_items": 36,
+  "generated_at": "2026-12-15T20:07:37.631799",
+  "total_items": 31,
   "items": [
     {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "description": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic f...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "description": "...",
+      "published_date": "2026-12-15T18:00:53",
+      "source": "Hugging Face Blog",
+      "category": "in_context_learning",
+      "keywords": [
+        "context",
+        "model",
+        "LLM",
+        "in-context"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "description": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accur...",
+      "published_date": "2026-12-15T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "reasoning",
+        "context",
+        "arxiv",
+        "RAG",
+        "model",
+        "large language model",
+        "experiment",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "description": "arXiv:2612.19200v1 Announce Type: new \nAbstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production...",
+      "published_date": "2026-12-15T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "context",
+        "arxiv",
+        "framework",
+        "paper",
+        "product",
+        "analysis",
+        "in-context"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "description": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and executi...",
+      "published_date": "2026-12-15T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "large language model",
+        "arxiv",
+        "model",
+        "API",
+        "experiment",
+        "GPT",
+        "LLM"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "description": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is p...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "prompt_engineering",
       "keywords": [
-        "LLM",
-        "prompt",
-        "tool",
-        "prompting",
         "reasoning",
-        "arxiv",
-        "RAG",
-        "context",
-        "model",
-        "framework"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "description": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experime...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "rag_retrieval",
-      "keywords": [
-        "augmented",
-        "retrieval",
-        "experiment",
-        "company",
-        "RAG",
-        "arxiv",
-        "model",
-        "analysis"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "url": "https://arxiv.org/abs/2612.17452",
-      "description": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "LLM",
-        "reasoning",
-        "multimodal",
-        "large language model",
-        "arxiv",
-        "model",
-        "analysis",
-        "framework"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "url": "https://arxiv.org/abs/2612.17453",
-      "description": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer audito...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "context_management",
-      "keywords": [
         "memory",
-        "audio",
-        "arxiv",
-        "RAG",
+        "alignment",
         "context",
-        "model",
-        "analysis",
-        "framework",
-        "context window"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "url": "https://arxiv.org/abs/2612.17495",
-      "description": "arXiv:2612.17495v1 Announce Type: new \nAbstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As ...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "tools_frameworks",
-      "keywords": [
-        "LLM",
-        "tool",
-        "API",
-        "RAG",
-        "large language model",
+        "instruction",
         "arxiv",
-        "model"
+        "product",
+        "RAG",
+        "context window",
+        "model",
+        "prompt",
+        "fine-tuning"
       ],
       "score": 1.0
     },
     {
-      "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
-      "url": "https://arxiv.org/abs/2612.17505",
-      "description": "arXiv:2612.17505v1 Announce Type: new \nAbstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves predictio...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "description": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person ...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
-        "prompt",
-        "study",
-        "RAG",
+        "experiment",
+        "reasoning",
+        "context",
+        "multimodal",
+        "framework",
         "arxiv",
         "model",
-        "analysis"
+        "large language model",
+        "ICL",
+        "LLM"
       ],
       "score": 1.0
     },
@@ -124,11 +124,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "LLM",
         "retrieval",
         "reasoning",
         "context",
-        "framework"
+        "framework",
+        "LLM"
       ],
       "score": 1.0
     },
@@ -140,10 +140,10 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "context",
+        "prompt engineering",
         "prompt",
         "context window",
-        "prompt engineering"
+        "context"
       ],
       "score": 1.0
     },
@@ -155,11 +155,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "audio",
         "reasoning",
-        "chain-of-thought",
         "CoT",
-        "framework"
+        "audio",
+        "framework",
+        "chain-of-thought"
       ],
       "score": 1.0
     },
@@ -171,9 +171,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "reasoning",
         "RAG",
-        "vector",
-        "reasoning"
+        "vector"
       ],
       "score": 1.0
     },
@@ -185,9 +185,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "retrieval",
         "RAG",
-        "augmented",
-        "retrieval"
+        "augmented"
       ],
       "score": 1.0
     },
@@ -199,14 +199,14 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "LLM",
         "retrieval",
         "reasoning",
         "vector",
-        "RAG",
-        "model",
         "framework",
-        "knowledge base"
+        "RAG",
+        "knowledge base",
+        "model",
+        "LLM"
       ],
       "score": 1.0
     },
@@ -231,9 +231,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
+        "retrieval",
         "RAG",
-        "augmented",
-        "retrieval"
+        "augmented"
       ],
       "score": 1.0
     },
@@ -245,11 +245,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "augmented",
         "retrieval",
-        "API",
+        "product",
         "RAG",
-        "product"
+        "API",
+        "augmented"
       ],
       "score": 1.0
     },
@@ -261,77 +261,27 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "LLM",
-        "prompt",
+        "context",
+        "framework",
         "paper",
         "prompt engineering",
-        "context",
-        "framework"
+        "prompt",
+        "LLM"
       ],
       "score": 1.0
     },
     {
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "description": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sh...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "description": "arXiv:2612.19275v1 Announce Type: new \nAbstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged ite...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
-        "experiment",
-        "library",
-        "RAG",
+        "platform",
         "arxiv",
-        "model"
-      ],
-      "score": 0.8
-    },
-    {
-      "title": "When Should Agents Build Reusable Tools?",
-      "url": "https://arxiv.org/abs/2612.17463",
-      "description": "arXiv:2612.17463v1 Announce Type: new \nAbstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "tools_frameworks",
-      "keywords": [
-        "LLM",
-        "tool",
         "study",
-        "API",
-        "arxiv",
-        "model"
-      ],
-      "score": 0.8
-    },
-    {
-      "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
-      "url": "https://arxiv.org/abs/2612.17504",
-      "description": "arXiv:2612.17504v1 Announce Type: new \nAbstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning sta...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "experiment",
-        "RAG",
-        "arxiv",
-        "model",
-        "framework"
-      ],
-      "score": 0.8
-    },
-    {
-      "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
-      "url": "https://arxiv.org/abs/2612.17576",
-      "description": "arXiv:2612.17576v1 Announce Type: new \nAbstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems r...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "industry_news",
-      "keywords": [
-        "transformer",
-        "company",
-        "arxiv",
-        "model",
-        "framework"
+        "LLM"
       ],
       "score": 0.8
     },
@@ -343,10 +293,10 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
+        "tool",
         "API",
         "context",
-        "model",
-        "tool"
+        "model"
       ],
       "score": 0.8
     },
@@ -359,52 +309,24 @@
       "category": "chain_of_thought",
       "keywords": [
         "reasoning",
-        "model",
-        "chain-of-thought"
+        "chain-of-thought",
+        "model"
       ],
       "score": 0.8
     },
     {
-      "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
-      "url": "https://arxiv.org/abs/2612.17564",
-      "description": "arXiv:2612.17564v1 Announce Type: new \nAbstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "description": "arXiv:2612.19276v1 Announce Type: new \nAbstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, ye...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
-        "API",
         "arxiv",
-        "experiment",
-        "study"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss",
-      "url": "https://arxiv.org/abs/2612.17604",
-      "description": "arXiv:2612.17604v1 Announce Type: new \nAbstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing th...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "context_management",
-      "keywords": [
-        "arxiv",
+        "research",
+        "framework",
         "model",
-        "attention"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry",
-      "url": "https://arxiv.org/abs/2612.17606",
-      "description": "arXiv:2612.17606v1 Announce Type: new \nAbstract: A central question in artificial intelligence and cognitive science is how language-like symbolic structure arises from perceptual experience. In this work, we show that discrete symbols and their contextual relations can emerge in neural networks whe...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "multimodal_context",
-      "keywords": [
-        "audio",
-        "context",
-        "model",
-        "arxiv"
+        "experiment"
       ],
       "score": 0.6
     },
@@ -417,8 +339,8 @@
       "category": "prompt_engineering",
       "keywords": [
         "library",
-        "prompt",
-        "prompt engineering"
+        "prompt engineering",
+        "prompt"
       ],
       "score": 0.6
     },
@@ -430,8 +352,8 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "context",
-        "tool"
+        "tool",
+        "context"
       ],
       "score": 0.6
     },
@@ -443,80 +365,39 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "paper",
+        "prompt engineering",
         "prompt",
-        "prompt engineering"
+        "paper"
       ],
       "score": 0.6
     },
     {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "description": "arXiv:2612.17398v1 Announce Type: new \nAbstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from ...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "arxiv",
-        "study"
-      ],
-      "score": 0.4
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "description": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hyp...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "description": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopenin...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
         "arxiv",
         "model",
-        "experiment"
+        "study",
+        "product"
       ],
       "score": 0.4
     },
     {
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "description": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technolo...",
-      "published_date": "2026-12-14T05:00:00",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "description": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can ...",
+      "published_date": "2026-12-15T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
         "arxiv",
-        "model",
-        "paper"
-      ],
-      "score": 0.4
-    },
-    {
-      "title": "Physics-Based Machine Learning: Lecture Notes",
-      "url": "https://arxiv.org/abs/2612.17513",
-      "description": "arXiv:2612.17513v1 Announce Type: new \nAbstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model bou...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "industry_news",
-      "keywords": [
-        "arxiv",
-        "model",
-        "example",
-        "company"
-      ],
-      "score": 0.4
-    },
-    {
-      "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
-      "url": "https://arxiv.org/abs/2612.17515",
-      "description": "arXiv:2612.17515v1 Announce Type: new \nAbstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and kno...",
-      "published_date": "2026-12-14T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "arxiv",
-        "image",
-        "model",
-        "analysis"
+        "research",
+        "framework",
+        "model"
       ],
       "score": 0.4
     },
@@ -541,8 +422,8 @@
       "category": "chain_of_thought",
       "keywords": [
         "step-by-step",
-        "paper",
-        "reasoning"
+        "reasoning",
+        "paper"
       ],
       "score": 0.4
     },
@@ -557,6 +438,42 @@
         "context"
       ],
       "score": 0.4
+    },
+    {
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "description": "...",
+      "published_date": "2026-12-15T15:13:08",
+      "source": "Hugging Face Blog",
+      "category": "industry_news",
+      "keywords": [
+        "model"
+      ],
+      "score": 0.2
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "description": "...",
+      "published_date": "2026-12-15T00:00:00",
+      "source": "Hugging Face Blog",
+      "category": "multimodal_context",
+      "keywords": [
+        "image"
+      ],
+      "score": 0.2
+    },
+    {
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "description": "...",
+      "published_date": "2026-12-15T00:00:00",
+      "source": "Hugging Face Blog",
+      "category": "industry_news",
+      "keywords": [
+        "model"
+      ],
+      "score": 0.2
     }
   ]
 }
