@@ -1,7 +1,40 @@
 {
-  "generated_at": "2026-12-23T20:06:23.742976",
-  "total_items": 19,
+  "generated_at": "2026-12-24T20:06:10.644311",
+  "total_items": 25,
   "items": [
+    {
+      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+      "url": "https://arxiv.org/abs/2612.37880",
+      "description": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "transformer",
+        "context",
+        "attention",
+        "study",
+        "arxiv"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+      "url": "https://arxiv.org/abs/2612.37934",
+      "description": "arXiv:2612.37934v1 Announce Type: new \nAbstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "fine-tuning",
+        "RAG",
+        "model",
+        "framework",
+        "study",
+        "arxiv"
+      ],
+      "score": 1.0
+    },
     {
       "title": "auto-ontology - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "url": "https://github.com/NVIDIA/auto-ontology",
@@ -10,11 +43,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "LLM",
-        "framework",
         "context",
+        "reasoning",
         "retrieval",
-        "reasoning"
+        "LLM",
+        "framework"
       ],
       "score": 1.0
     },
@@ -26,10 +59,10 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "context window",
-        "context",
         "prompt engineering",
-        "prompt"
+        "prompt",
+        "context window",
+        "context"
       ],
       "score": 1.0
     },
@@ -41,11 +74,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "chain-of-thought",
         "audio",
-        "framework",
         "CoT",
-        "reasoning"
+        "chain-of-thought",
+        "reasoning",
+        "framework"
       ],
       "score": 1.0
     },
@@ -57,9 +90,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "reasoning",
         "RAG",
-        "vector",
-        "reasoning"
+        "vector"
       ],
       "score": 1.0
     },
@@ -71,8 +104,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
         "augmented",
+        "RAG",
         "retrieval"
       ],
       "score": 1.0
@@ -85,14 +118,14 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "LLM",
-        "RAG",
-        "framework",
-        "vector",
-        "retrieval",
         "knowledge base",
         "reasoning",
-        "model"
+        "RAG",
+        "vector",
+        "model",
+        "retrieval",
+        "LLM",
+        "framework"
       ],
       "score": 1.0
     },
@@ -104,8 +137,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
-        "fine-tuning"
+        "fine-tuning",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -117,8 +150,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
         "augmented",
+        "RAG",
         "retrieval"
       ],
       "score": 1.0
@@ -131,11 +164,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "product",
-        "RAG",
+        "augmented",
         "API",
+        "RAG",
         "retrieval",
-        "augmented"
+        "product"
       ],
       "score": 1.0
     },
@@ -147,14 +180,29 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "context",
         "paper",
-        "LLM",
-        "prompt",
-        "framework",
         "prompt engineering",
-        "context"
+        "LLM",
+        "framework",
+        "prompt"
       ],
       "score": 1.0
+    },
+    {
+      "title": "When Decodable Grid States Fail to Compose",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "description": "arXiv:2612.37803v1 Announce Type: new \nAbstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate where these failures arise in Transformers that execute sequences of operations on s...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "model",
+        "transformer",
+        "experiment",
+        "arxiv"
+      ],
+      "score": 0.8
     },
     {
       "title": "fastapi_mcp - Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
@@ -164,10 +212,10 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
-        "API",
         "model",
-        "context"
+        "context",
+        "tool",
+        "API"
       ],
       "score": 0.8
     },
@@ -179,11 +227,70 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "reasoning",
         "model",
-        "chain-of-thought",
-        "reasoning"
+        "chain-of-thought"
       ],
       "score": 0.8
+    },
+    {
+      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+      "url": "https://arxiv.org/abs/2612.37828",
+      "description": "arXiv:2612.37828v1 Announce Type: new \nAbstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when ...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "RAG",
+        "arxiv"
+      ],
+      "score": 0.6
+    },
+    {
+      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+      "url": "https://arxiv.org/abs/2612.37893",
+      "description": "arXiv:2612.37893v1 Announce Type: new \nAbstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in th...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "embedding",
+        "model",
+        "arxiv"
+      ],
+      "score": 0.6
+    },
+    {
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "description": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "rag_retrieval",
+      "keywords": [
+        "embedding",
+        "image",
+        "model",
+        "arxiv"
+      ],
+      "score": 0.6
+    },
+    {
+      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+      "url": "https://arxiv.org/abs/2612.37948",
+      "description": "arXiv:2612.37948v1 Announce Type: new \nAbstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermitten...",
+      "published_date": "2026-12-24T05:00:00",
+      "source": "arXiv",
+      "category": "tools_frameworks",
+      "keywords": [
+        "library",
+        "model",
+        "platform",
+        "memory",
+        "framework",
+        "arxiv"
+      ],
+      "score": 0.6
     },
     {
       "title": "yao-open-prompts - Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.",
@@ -193,9 +300,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "library",
         "prompt engineering",
-        "prompt"
+        "prompt",
+        "library"
       ],
       "score": 0.6
     },
@@ -207,8 +314,8 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "tool",
-        "context"
+        "context",
+        "tool"
       ],
       "score": 0.6
     },
@@ -263,18 +370,6 @@
         "context"
       ],
       "score": 0.4
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "description": "...",
-      "published_date": "2026-12-21T17:08:49",
-      "source": "Hugging Face Blog",
-      "category": "prompt_engineering",
-      "keywords": [
-        "prompt"
-      ],
-      "score": 0.2
     }
   ]
 }
