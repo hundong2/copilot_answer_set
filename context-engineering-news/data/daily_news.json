@@ -1,37 +1,118 @@
 {
-  "generated_at": "2026-12-24T20:06:10.644311",
-  "total_items": 25,
+  "generated_at": "2026-12-25T20:06:05.430842",
+  "total_items": 27,
   "items": [
     {
-      "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
-      "url": "https://arxiv.org/abs/2612.37880",
-      "description": "arXiv:2612.37880v1 Announce Type: new \nAbstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test...",
-      "published_date": "2026-12-24T05:00:00",
+      "title": "(Why) Are AI Models Dishonest?",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "description": "arXiv:2612.37768v1 Announce Type: new \nAbstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a...",
+      "published_date": "2026-12-25T05:00:00",
       "source": "arXiv",
-      "category": "research_papers",
+      "category": "prompt_engineering",
       "keywords": [
-        "transformer",
-        "context",
         "attention",
-        "study",
-        "arxiv"
+        "instruction",
+        "context",
+        "arxiv",
+        "model",
+        "large language model",
+        "framework",
+        "prompt"
       ],
       "score": 1.0
     },
     {
-      "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
-      "url": "https://arxiv.org/abs/2612.37934",
-      "description": "arXiv:2612.37934v1 Announce Type: new \nAbstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer...",
-      "published_date": "2026-12-24T05:00:00",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "description": "arXiv:2612.37838v1 Announce Type: new \nAbstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an age...",
+      "published_date": "2026-12-25T05:00:00",
+      "source": "arXiv",
+      "category": "industry_news",
+      "keywords": [
+        "GPT",
+        "arxiv",
+        "model",
+        "product",
+        "release",
+        "ICL"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "description": "arXiv:2612.37840v1 Announce Type: new \nAbstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration,...",
+      "published_date": "2026-12-25T05:00:00",
+      "source": "arXiv",
+      "category": "industry_news",
+      "keywords": [
+        "LLM",
+        "context",
+        "prompting",
+        "tool",
+        "arxiv",
+        "fine-tuning",
+        "model",
+        "large language model",
+        "vector",
+        "API",
+        "release",
+        "prompt"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "description": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic...",
+      "published_date": "2026-12-25T05:00:00",
       "source": "arXiv",
       "category": "research_papers",
       "keywords": [
-        "fine-tuning",
-        "RAG",
+        "context",
+        "arxiv",
         "model",
-        "framework",
+        "large language model",
+        "reasoning",
+        "analysis"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "description": "arXiv:2612.37899v1 Announce Type: new \nAbstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an...",
+      "published_date": "2026-12-25T05:00:00",
+      "source": "arXiv",
+      "category": "research_papers",
+      "keywords": [
+        "context",
+        "example",
+        "arxiv",
+        "model",
+        "alignment",
         "study",
-        "arxiv"
+        "in-context",
+        "prompt",
+        "experiment"
+      ],
+      "score": 1.0
+    },
+    {
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "url": "https://arxiv.org/abs/2612.37911",
+      "description": "arXiv:2612.37911v1 Announce Type: new \nAbstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two way...",
+      "published_date": "2026-12-25T05:00:00",
+      "source": "arXiv",
+      "category": "chain_of_thought",
+      "keywords": [
+        "LLM",
+        "CoT",
+        "chain-of-thought",
+        "arxiv",
+        "reasoning",
+        "RAG",
+        "analysis"
       ],
       "score": 1.0
     },
@@ -43,11 +124,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "LLM",
         "context",
         "reasoning",
-        "retrieval",
-        "LLM",
-        "framework"
+        "framework",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -61,8 +142,8 @@
       "keywords": [
         "prompt engineering",
         "prompt",
-        "context window",
-        "context"
+        "context",
+        "context window"
       ],
       "score": 1.0
     },
@@ -74,8 +155,8 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "audio",
         "CoT",
+        "audio",
         "chain-of-thought",
         "reasoning",
         "framework"
@@ -105,8 +186,8 @@
       "category": "rag_retrieval",
       "keywords": [
         "augmented",
-        "RAG",
-        "retrieval"
+        "retrieval",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -118,14 +199,14 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "knowledge base",
-        "reasoning",
-        "RAG",
-        "vector",
-        "model",
-        "retrieval",
         "LLM",
-        "framework"
+        "knowledge base",
+        "vector",
+        "reasoning",
+        "model",
+        "RAG",
+        "framework",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -151,8 +232,8 @@
       "category": "rag_retrieval",
       "keywords": [
         "augmented",
-        "RAG",
-        "retrieval"
+        "retrieval",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -167,8 +248,8 @@
         "augmented",
         "API",
         "RAG",
-        "retrieval",
-        "product"
+        "product",
+        "retrieval"
       ],
       "score": 1.0
     },
@@ -180,27 +261,30 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "LLM",
         "context",
         "paper",
-        "prompt engineering",
-        "LLM",
         "framework",
+        "prompt engineering",
         "prompt"
       ],
       "score": 1.0
     },
     {
-      "title": "When Decodable Grid States Fail to Compose",
-      "url": "https://arxiv.org/abs/2612.37803",
-      "description": "arXiv:2612.37803v1 Announce Type: new \nAbstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate where these failures arise in Transformers that execute sequences of operations on s...",
-      "published_date": "2026-12-24T05:00:00",
+      "title": "Rethinking Abstraction in AI",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "description": "arXiv:2612.37879v1 Announce Type: new \nAbstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, pro...",
+      "published_date": "2026-12-25T05:00:00",
       "source": "arXiv",
-      "category": "research_papers",
+      "category": "prompt_engineering",
       "keywords": [
+        "context",
+        "prompting",
+        "arxiv",
         "model",
-        "transformer",
-        "experiment",
-        "arxiv"
+        "product",
+        "prompt",
+        "vision"
       ],
       "score": 0.8
     },
@@ -212,9 +296,9 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "model",
         "context",
         "tool",
+        "model",
         "API"
       ],
       "score": 0.8
@@ -228,67 +312,23 @@
       "category": "chain_of_thought",
       "keywords": [
         "reasoning",
-        "model",
-        "chain-of-thought"
+        "chain-of-thought",
+        "model"
       ],
       "score": 0.8
     },
     {
-      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
-      "url": "https://arxiv.org/abs/2612.37828",
-      "description": "arXiv:2612.37828v1 Announce Type: new \nAbstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when ...",
-      "published_date": "2026-12-24T05:00:00",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "description": "arXiv:2612.37904v1 Announce Type: new \nAbstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, diffe...",
+      "published_date": "2026-12-25T05:00:00",
       "source": "arXiv",
-      "category": "rag_retrieval",
+      "category": "prompt_engineering",
       "keywords": [
-        "RAG",
-        "arxiv"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
-      "url": "https://arxiv.org/abs/2612.37893",
-      "description": "arXiv:2612.37893v1 Announce Type: new \nAbstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in th...",
-      "published_date": "2026-12-24T05:00:00",
-      "source": "arXiv",
-      "category": "rag_retrieval",
-      "keywords": [
-        "embedding",
-        "model",
-        "arxiv"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-      "url": "https://arxiv.org/abs/2612.37926",
-      "description": "arXiv:2612.37926v1 Announce Type: new \nAbstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures...",
-      "published_date": "2026-12-24T05:00:00",
-      "source": "arXiv",
-      "category": "rag_retrieval",
-      "keywords": [
-        "embedding",
-        "image",
-        "model",
-        "arxiv"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
-      "url": "https://arxiv.org/abs/2612.37948",
-      "description": "arXiv:2612.37948v1 Announce Type: new \nAbstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermitten...",
-      "published_date": "2026-12-24T05:00:00",
-      "source": "arXiv",
-      "category": "tools_frameworks",
-      "keywords": [
-        "library",
-        "model",
-        "platform",
-        "memory",
-        "framework",
-        "arxiv"
+        "LLM",
+        "arxiv",
+        "prompt",
+        "model"
       ],
       "score": 0.6
     },
@@ -300,9 +340,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
+        "library",
         "prompt engineering",
-        "prompt",
-        "library"
+        "prompt"
       ],
       "score": 0.6
     },
@@ -320,6 +360,19 @@
       "score": 0.6
     },
     {
+      "title": "optillm - OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required",
+      "url": "https://github.com/algorithmicsuperintelligence/optillm",
+      "description": "OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required",
+      "published_date": "2024-08-22T19:46:07+00:00",
+      "source": "GitHub",
+      "category": "chain_of_thought",
+      "keywords": [
+        "reasoning",
+        "LLM"
+      ],
+      "score": 0.6
+    },
+    {
       "title": "AlphaCodium - Official implementation for the paper: \"Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering\"\"",
       "url": "https://github.com/Codium-ai/AlphaCodium",
       "description": "Official implementation for the paper: \"Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering\"\"",
@@ -327,21 +380,25 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "paper",
         "prompt engineering",
-        "prompt"
+        "prompt",
+        "paper"
       ],
       "score": 0.6
     },
     {
-      "title": "optillm - Optimizing inference proxy for LLMs",
-      "url": "https://github.com/algorithmicsuperintelligence/optillm",
-      "description": "Optimizing inference proxy for LLMs",
-      "published_date": "2024-08-22T19:46:07+00:00",
-      "source": "GitHub",
-      "category": "prompt_engineering",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "description": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-sp...",
+      "published_date": "2026-12-25T05:00:00",
+      "source": "arXiv",
+      "category": "industry_news",
       "keywords": [
-        "LLM"
+        "arxiv",
+        "model",
+        "reasoning",
+        "release",
+        "template"
       ],
       "score": 0.4
     },
@@ -353,9 +410,9 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "paper",
         "reasoning",
-        "step-by-step"
+        "step-by-step",
+        "paper"
       ],
       "score": 0.4
     },
