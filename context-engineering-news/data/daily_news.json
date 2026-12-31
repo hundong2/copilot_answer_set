@@ -1,95 +1,7 @@
 {
-  "generated_at": "2026-12-30T22:53:39.286942",
-  "total_items": 27,
+  "generated_at": "2026-12-31T20:06:12.690191",
+  "total_items": 18,
   "items": [
-    {
-      "title": "Compositional Gender Associations in Language Models",
-      "url": "https://arxiv.org/abs/2612.41493",
-      "description": "arXiv:2612.41493v1 Announce Type: new \nAbstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context. ...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "analysis",
-        "model",
-        "arxiv",
-        "context",
-        "instruction"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-      "url": "https://arxiv.org/abs/2612.41495",
-      "description": "arXiv:2612.41495v1 Announce Type: new \nAbstract: Improving a text-to-SQL model requires researchers to identify promising methods, test them within a compute budget, and revise their plans as evidence accumulates. Can LLM agents make these decisions effectively? We introduce AutoResearch-SQL to stud...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "model",
-        "research",
-        "arxiv",
-        "study",
-        "experiment",
-        "LLM"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
-      "url": "https://arxiv.org/abs/2612.41598",
-      "description": "arXiv:2612.41598v1 Announce Type: new \nAbstract: Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may not. Demographics have been tested as predictors of this variability with mixed success, and cross-cultural studies further link offensiveness to annota...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "in_context_learning",
-      "keywords": [
-        "prompt",
-        "model",
-        "augmented",
-        "arxiv",
-        "in-context",
-        "context",
-        "retrieval",
-        "ICL"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
-      "url": "https://arxiv.org/abs/2612.41622",
-      "description": "arXiv:2612.41622v1 Announce Type: new \nAbstract: Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "RAG",
-        "prompt",
-        "model",
-        "arxiv",
-        "study",
-        "RLHF",
-        "alignment",
-        "context",
-        "experiment"
-      ],
-      "score": 1.0
-    },
-    {
-      "title": "When and Why Gating Helps Attention",
-      "url": "https://arxiv.org/abs/2612.41667",
-      "description": "arXiv:2612.41667v1 Announce Type: new \nAbstract: In this version of the work, we compare a G1 position output gate against a learned sink logit in decoder-only Transformers. Both mechanisms lower held-out loss, but G1, with 8,224 extra parameters, does not bring any meaningful gain over the sink wit...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "context_management",
-      "keywords": [
-        "transformer",
-        "model",
-        "arxiv",
-        "attention",
-        "context"
-      ],
-      "score": 1.0
-    },
     {
       "title": "auto-ontology - Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "url": "https://github.com/NVIDIA/auto-ontology",
@@ -98,11 +10,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "reasoning",
-        "framework",
-        "context",
         "retrieval",
-        "LLM"
+        "context",
+        "LLM",
+        "reasoning",
+        "framework"
       ],
       "score": 1.0
     },
@@ -114,9 +26,9 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "context window",
         "prompt engineering",
         "prompt",
+        "context window",
         "context"
       ],
       "score": 1.0
@@ -129,11 +41,11 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
+        "CoT",
+        "chain-of-thought",
         "reasoning",
         "framework",
-        "audio",
-        "CoT",
-        "chain-of-thought"
+        "audio"
       ],
       "score": 1.0
     },
@@ -146,8 +58,8 @@
       "category": "chain_of_thought",
       "keywords": [
         "RAG",
-        "reasoning",
-        "vector"
+        "vector",
+        "reasoning"
       ],
       "score": 1.0
     },
@@ -159,9 +71,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
+        "augmented",
         "retrieval",
-        "augmented"
+        "RAG"
       ],
       "score": 1.0
     },
@@ -173,14 +85,14 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
-        "model",
-        "knowledge base",
-        "reasoning",
-        "vector",
-        "framework",
         "retrieval",
-        "LLM"
+        "vector",
+        "RAG",
+        "LLM",
+        "reasoning",
+        "framework",
+        "knowledge base",
+        "model"
       ],
       "score": 1.0
     },
@@ -192,8 +104,8 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
-        "fine-tuning"
+        "fine-tuning",
+        "RAG"
       ],
       "score": 1.0
     },
@@ -205,9 +117,9 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
+        "augmented",
         "retrieval",
-        "augmented"
+        "RAG"
       ],
       "score": 1.0
     },
@@ -219,11 +131,11 @@
       "source": "GitHub",
       "category": "rag_retrieval",
       "keywords": [
-        "RAG",
+        "retrieval",
         "augmented",
-        "product",
+        "RAG",
         "API",
-        "retrieval"
+        "product"
       ],
       "score": 1.0
     },
@@ -235,30 +147,14 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "prompt",
+        "context",
+        "prompt engineering",
+        "LLM",
         "paper",
         "framework",
-        "prompt engineering",
-        "context",
-        "LLM"
+        "prompt"
       ],
       "score": 1.0
-    },
-    {
-      "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
-      "url": "https://arxiv.org/abs/2612.41561",
-      "description": "arXiv:2612.41561v1 Announce Type: new \nAbstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languages. It combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual dictionaries and cognate lists. Words are joined across sources and scripts, and a sma...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "model",
-        "arxiv",
-        "experiment",
-        "ICL",
-        "LLM"
-      ],
-      "score": 0.8
     },
     {
       "title": "fastapi_mcp - Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
@@ -268,10 +164,10 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "context",
         "API",
+        "tool",
         "model",
-        "tool"
+        "context"
       ],
       "score": 0.8
     },
@@ -288,33 +184,6 @@
         "reasoning"
       ],
       "score": 0.8
-    },
-    {
-      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
-      "url": "https://arxiv.org/abs/2612.41478",
-      "description": "arXiv:2612.41478v1 Announce Type: new \nAbstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast ...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "rag_retrieval",
-      "keywords": [
-        "RAG",
-        "arxiv",
-        "model"
-      ],
-      "score": 0.6
-    },
-    {
-      "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
-      "url": "https://arxiv.org/abs/2612.41526",
-      "description": "arXiv:2612.41526v1 Announce Type: new \nAbstract: Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicit. We present GeoMeter, a character-level classifier that learns a monotone phase coordinate and pools...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "context",
-        "arxiv"
-      ],
-      "score": 0.6
     },
     {
       "title": "yao-open-prompts - Practical bilingual AI prompt library for prompt engineering, work, learning, content, marketing, and everyday use.",
@@ -338,8 +207,8 @@
       "source": "GitHub",
       "category": "tools_frameworks",
       "keywords": [
-        "context",
-        "tool"
+        "tool",
+        "context"
       ],
       "score": 0.6
     },
@@ -351,8 +220,8 @@
       "source": "GitHub",
       "category": "chain_of_thought",
       "keywords": [
-        "reasoning",
-        "LLM"
+        "LLM",
+        "reasoning"
       ],
       "score": 0.6
     },
@@ -364,25 +233,11 @@
       "source": "GitHub",
       "category": "prompt_engineering",
       "keywords": [
-        "paper",
         "prompt engineering",
-        "prompt"
+        "prompt",
+        "paper"
       ],
       "score": 0.6
-    },
-    {
-      "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
-      "url": "https://arxiv.org/abs/2612.41716",
-      "description": "arXiv:2612.41716v1 Announce Type: new \nAbstract: Coding systems equipped with modern coding harnesses can delegate work to subagents. However, during task execution, developers have little visibility into whether delegation occurs or whether dividing the work actually saves time or money. We introdu...",
-      "published_date": "2026-12-29T05:00:00",
-      "source": "arXiv",
-      "category": "research_papers",
-      "keywords": [
-        "arxiv",
-        "model",
-        "experiment"
-      ],
-      "score": 0.4
     },
     {
       "title": "Video-of-Thought - Video Chain of Thought, Codes for ICML 2024 paper: \"Video-of-Thought: Step-by-Step Video Reasoning from Perception to Cognition\"",
